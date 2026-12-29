@@ -42,7 +42,8 @@ One run on one PC, yours will differ.
 
 1. Get the installer from [Releases](https://github.com/VlexWest/chillwatt/releases) (Windows 11, x64).
 2. Windows may warn you, because the app isn't signed. Compare the file with its `.sha256`, then choose **More info** and **Run anyway**.
-3. For CPU temperature and Heat guard, also install the free [PawnIO driver](https://pawnio.eu/). Everything else works without it.
+
+Setup also installs [PawnIO](https://pawnio.eu/), the signed driver that reads the CPU temperature.
 
 Tested on one desktop PC with an AMD CPU and GPU. Intel, NVIDIA and laptops are supported in the code but untested. [Tell me how it goes](https://github.com/VlexWest/chillwatt/issues).
 

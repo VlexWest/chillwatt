@@ -124,6 +124,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## PawnIO driver
+
+Chillwatt bundles the unmodified [PawnIO 2.2.0 installer](https://github.com/namazso/PawnIO.Setup/releases/tag/2.2.0)
+by namazso. Its licence states: “This installer can be redistributed unmodified”.
+
 ## PawnIO modules
 
 `AMDFamily17.bin` and `IntelMSR.bin` read CPU sensors. Copyright namazso, LGPL-2.1-or-later, unmodified from
