@@ -1,0 +1,37 @@
+# Chillwatt Licence
+
+Copyright (c) 2026 VlexWest (Alex West, https://thewest.cc). All rights reserved.
+
+By installing or using Chillwatt you agree to these terms.
+
+## Personal and noncommercial use is free
+
+You may install and use Chillwatt free of charge on any number of your own PCs for personal and other noncommercial purposes.
+Schools and charities may use it free of charge too.
+
+## Commercial use needs a licence
+
+Using Chillwatt for paid work, in a business or in any other commercial setting needs a separate licence from the copyright
+holder. Ask through https://thewest.cc.
+
+## Sharing
+
+You may pass on the unmodified installer free of charge. You may not sell or rent out Chillwatt, bundle it with a paid product
+or service, or publish modified versions of it.
+
+## Reverse engineering
+
+You may not decompile, reverse engineer or modify Chillwatt, except where the law allows it regardless of these terms. You may
+modify and replace the parts under the GNU Lesser General Public License. You may also modify the sensor helper that uses them
+for your own use, as far as needed to work with a changed part, and reverse engineer it to debug such changes.
+
+## Parts from others
+
+Chillwatt contains work from others, listed in THIRD_PARTY.md and licenses.txt. Those parts stay under their own licences,
+which come first for them.
+
+## No warranty
+
+Chillwatt comes as it is, without any warranty, as far as the law allows. The copyright holder is not liable for damage from
+using it, as far as the law allows. Liability that cannot be excluded by law, for example for intent, gross negligence or
+injury to people, stays unaffected.
