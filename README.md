@@ -9,8 +9,6 @@ Fast native app with real liquid glass, written in Rust 🦀
 
 <img src="docs/demo.webp" width="860" alt="Chillwatt on a Ryzen 7 5800X: 83 °C on Full speed, 53 °C on Chill">
 
-<sub>Real recording. Heating up and cooling down is sped up 4x.</sub>
-
 </div>
 
 ## ❄️ What it does
@@ -24,8 +22,6 @@ Full load on a Ryzen 7 5800X, measured with the built-in proof test:
 | 🌡️ Temperature | 70 °C | **51 °C** |
 | ⚡ CPU power | 93 W | **51 W** |
 | 🏁 Speed | 100 % | 82 % |
-
-One run on one PC, yours will differ.
 
 ## ✨ Features
 
@@ -45,7 +41,7 @@ One run on one PC, yours will differ.
 
 Setup also installs [PawnIO](https://pawnio.eu/), the signed driver that reads the CPU temperature.
 
-Tested on one desktop PC with an AMD CPU and GPU. Intel, NVIDIA and laptops are supported in the code but untested. [Tell me how it goes](https://github.com/VlexWest/chillwatt/issues).
+Something not working? [Tell me](https://github.com/VlexWest/chillwatt/issues).
 
 ## 🔒 Privacy
 
