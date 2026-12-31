@@ -15,13 +15,13 @@ Fast native app with real liquid glass, written in Rust 🦀
 
 Your CPU boosts far above its base clock. That last bit of speed costs a lot of heat. Chillwatt turns boost off when you don't need it, through its own Windows power plan. Your plan is never edited and comes back when you quit.
 
-Full load on a Ryzen 7 5800X, measured with the built-in proof test:
+Full load on a Ryzen 7 5800X:
 
 | | Your plan | Chill |
 | --- | --- | --- |
-| 🌡️ Temperature | 70 °C | **51 °C** |
-| ⚡ CPU power | 93 W | **51 W** |
-| 🏁 Speed | 100 % | 82 % |
+| 🌡️ Temperature | 89 °C | **60 °C** |
+| ⚡ CPU power | 138 W | **73 W** |
+| 🏁 Speed | 100 % | 85 % |
 
 ## ✨ Features
 
