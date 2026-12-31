@@ -49,7 +49,7 @@ Tested on one desktop PC with an AMD CPU and GPU. Intel, NVIDIA and laptops are 
 
 ## 🔒 Privacy
 
-No telemetry, no account, no ads. Once a day Chillwatt looks on GitHub for a new version, which you can switch off. GitHub sees that like any other download, Chillwatt adds nothing about you or your PC. Chillwatt also keeps daily totals of CPU power, temperature and cooling time. They stay on your PC and are never sent. The app runs without admin rights. Only two small helpers need them: one reads the CPU temperature, one installs updates you clicked on.
+No telemetry, no account, no third-party ads. Once a day Chillwatt looks on GitHub for a new version, which you can switch off. GitHub sees that like any other download, Chillwatt adds nothing about you or your PC. Chillwatt also keeps daily totals of CPU power, temperature and cooling time. They stay on your PC and are never sent. The app runs without admin rights. Only two small helpers need them: one reads the CPU temperature, one installs updates you clicked on.
 
 ## 📄 License
 
