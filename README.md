@@ -36,7 +36,7 @@ Full load on a Ryzen 7 5800X:
 
 ## 📦 Install
 
-1. Get the installer from [Releases](https://github.com/VlexWest/chillwatt/releases) (Windows 11, x64).
+1. Get the installer from [Releases](https://github.com/VlexWest/chillwatt/releases) (Windows 10 or 11, x64).
 2. Windows may warn you, because the app isn't signed. Compare the file with its `.sha256`, then choose **More info** and **Run anyway**.
 
 Setup also installs [PawnIO](https://pawnio.eu/), the signed driver that reads the CPU temperature.
