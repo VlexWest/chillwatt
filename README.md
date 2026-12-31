@@ -7,7 +7,7 @@
 **A cooler, quieter Windows PC in one click.**<br>
 Fast native app with real liquid glass, written in Rust 🦀
 
-<img src="docs/demo.webp" width="860" alt="Chillwatt on a Ryzen 7 5800X: 83 °C on Full speed, 53 °C on Chill">
+<img src="docs/demo.webp" width="860" alt="Chillwatt on a Ryzen 7 5800X: 90 °C on Full speed, 62 °C on Chill">
 
 </div>
 
